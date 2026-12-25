@@ -703,7 +703,7 @@
    频道简介原话：可以签到白嫖，好用。
    https://t.me/BUGSGK_BOT
 
-164. **C罗全国医疗机器人** —— @panguylgh_bot
+164. **C罗全国医疗机器人** <img src="panguylgh_bot.jpg" width="40"> —— @panguylgh_bot
    频道收录，暂无一句话说明。
    https://t.me/panguylgh_bot
 
@@ -711,7 +711,7 @@
    频道简介原话：可以签到白嫖，好用。
    https://t.me/DATA_007bot
 
-166. **Datainit** —— @Datainit_bot
+166. **Datainit** <img src="Datainit_bot.jpg" width="40"> —— @Datainit_bot
    频道收录，暂无一句话说明。
    https://t.me/Datainit_bot
 
@@ -719,7 +719,7 @@
    页面自述：史上最牛逼检验机器人！ 内附超多政务功能 ！ （PS：还有很多批量检验的功能哦） 频道 @morisummer888 客服 @nlqun。
    https://t.me/muyin_Death_bot
 
-168. **Hand政务机器人** —— @HandSGK_BOT
+168. **Hand政务机器人** <img src="HandSGK_BOT.jpg" width="40"> —— @HandSGK_BOT
    频道简介原话：可以签到白嫖，好用。
    https://t.me/HandSGK_BOT
 
@@ -791,7 +791,7 @@
    自述综合机器人，挂了两个家：@baozisgk、@baozidiansgk。综合类的字段清单没写，先小额试出结果再谈量。
    https://t.me/baozidbot
 
-186. **医疗记录发票bot-免费查档开户** —— @yiliaopjbot
+186. **医疗记录发票bot-免费查档开户** <img src="yiliaopjbot.jpg" width="40"> —— @yiliaopjbot
    频道简介原话：签到两天可以查询一次。
    https://t.me/yiliaopjbot
 
@@ -799,7 +799,7 @@
    频道简介原话：可以签到白嫖，好用。
    https://t.me/DingDangCats_Bot
 
-188. **小u免费大头** —— @xiaoumianfeidatoubot
+188. **小u免费大头** <img src="xiaoumianfeidatoubot.jpg" width="40"> —— @xiaoumianfeidatoubot
    频道简介原话：免费查大头，邀请签到都可以获得积分，邀请到79人可以获得大量积分。
    https://t.me/xiaoumianfeidatoubot
 
@@ -863,7 +863,7 @@
    页面自述：玖盛团队倾力支持，适用于综合信息查询 官方频道: @jsdb_888 玖盛供需: @jsgx_888。
    https://t.me/jscx_888_bot
 
-204. **社工库机器人推荐** —— @HMBBSGKBOT
+204. **社工库机器人推荐** <img src="HMBBSGKBOT.jpg" width="40"> —— @HMBBSGKBOT
    频道简介原话：免费综合数据机器人，数据量180e-230e，。
    https://t.me/HMBBSGKBOT
 
