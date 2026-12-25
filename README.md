@@ -343,6 +343,591 @@
    2026 新收录的查询机器人。简介只留了一句默认说明，没写具体查询范围，能查什么以私聊实测为准。先说清：这类不写简介的新号数据量普遍有限，别当主力库用，拿免费额度先试它能不能出真实结果，出得来再谈付费，出不来就换下一家。
    https://t.me/WDNSGKbot
 
+74. **情报局社工库之玄武** <img src="qingbaobu.jpg" width="40"> —— @qingbaobu
+   公开标注：手机号、身份证、独家车主数据（自称 2 亿条），以及独家的「姓名选人」——按姓名筛人时可以自己勾地区和年龄段，命中率比盲查高。自带循环查询，同一个案子连着跑不会重复消耗额度。入口月活约 10 万，是这批里唯一明确写了运营年限（5 年）和新人免费次数（5 次）的一家。频道里对它的评价是「免费，积分给的很大方，数据也还不错」。
+   https://t.me/qingbaobu
+
+75. **暗精灵（新入口）** <img src="AJL011_bot.jpg" width="40"> —— @AJL011_bot
+   与 @AJL05_bot 同一品牌、同一份公开字段说明，作为备用入口分流。两个号都进不去的时候优先换另一个试，别在同一个号上反复重试。
+   https://t.me/AJL011_bot
+
+76. **社工库机器人** <img src="sgk123bot.jpg" width="40"> —— @sgk123bot
+   自述支持个人常用密码、开房记录、贷款记录、电话机主信息、微博用户信息、QQ 绑定信息、身份证、车牌查询、外卖地址、个人就职公司、事业单位、个人银行信息、企业法人、LOL 账号信息共 14 项。把清单直接摆出来的是少数，值得先试。
+   https://t.me/sgk123bot
+
+77. **天网-社工库** <img src="TW001SGK_BOT.jpg" width="40"> —— @TW001SGK_BOT
+   页面自述：免费查询手机号、身份证、QQ号、微信号、银行卡、车牌号、邮箱、贴吧ID、微博ID、钉钉、快手、脸书、推特、IMEI，多元档案信息全覆盖，支持模糊身份证号手机号补齐、全国猎魔。 社工库唯一客服：@TWSGKWD。
+   https://t.me/TW001SGK_BOT
+
+78. **星渊社工库** <img src="xysgkcd_bot.jpg" width="40"> —— @xysgkcd_bot
+   页面自述：免费查询手机号、身份证、QQ号、微信号、银行卡、车牌号、邮箱、贴吧ID、微博ID、钉钉、快手、脸书、推特、IMEI，多元档案信息全覆盖，支持模糊身份证号手机号补齐、全国猎魔。 社工库唯一客服：@XYSGKC。
+   https://t.me/xysgkcd_bot
+
+79. **阿里云社工库** <img src="AliCloudSGK_Bot.jpg" width="40"> —— @AliCloudSGK_Bot
+   页面自述：支持免费查询：手机号、身份证、QQ号、微信号、银行卡、车牌号、邮箱、贴吧ID、微博ID、钉钉、快手、脸书、推特、IMEI。涵括多元档案信息。支持模糊身份证、手机号补齐，支持全国猎魔 社工库官方客服：@AliSGKKF。
+   https://t.me/AliCloudSGK_Bot
+
+80. **天眼社工库天枢** <img src="tianyanSGK2bot.jpg" width="40"> —— @tianyanSGK2bot
+   页面自述：数据数百亿 独家姓名选人(可手动按选择地区年龄) 全网独家 非常方便 新人也好上手 查人是一流的,还带循环查询(避免多次查询) 独家2亿车主数据,手机身份证数十亿 新人免费5次.邀请不限制。 入口月活约 12,102。
+   https://t.me/tianyanSGK2bot
+
+81. **天眼社工库天玑** <img src="tianyanSGKbot.jpg" width="40"> —— @tianyanSGKbot
+   自述数据数百亿，独家姓名选人（可手动按地区、年龄筛），支持循环查询避免同一目标重复扣费，另有独家 2 亿车主数据、手机与身份证数据数十亿。新人免费 5 次、邀请不限额。入口月活 5.1 万，是这个品牌的主号。
+   https://t.me/tianyanSGKbot
+
+82. **公益神** <img src="kunlunSGK_bot.jpg" width="40"> —— @kunlunSGK_bot
+   频道简介原话：免费的多功能机器人，二三要素验证，身份证补齐，手机号补齐，全国猎魔，法人查询。
+   https://t.me/kunlunSGK_bot
+
+83. **2号机器人** <img src="cdw_022bot.jpg" width="40"> —— @cdw_022bot
+   页面自述：全网最牛5年老牌社工库 数据数百亿 独家姓名选人(可手动按选择地区年龄) 全网独家 非常方便 新人也好上手 查人是一流的,还带循环查询(避免多次查询) 独家2亿车主数据,手机身份证数十亿 新人免费5次.邀请不限制。
+   https://t.me/cdw_022bot
+
+84. **X情报站** <img src="bianfusgkbot.jpg" width="40"> —— @bianfusgkbot
+   频道简介原话：查微博、Q绑、快递地址、三要素、疫苗记录、补齐猎魔。
+   https://t.me/bianfusgkbot
+
+85. **天机阁社工库之太玄** <img src="tianjigeSGK3bot.jpg" width="40"> —— @tianjigeSGK3bot
+   页面自述：数据数百亿 独家姓名选人(可手动按选择地区年龄) 全网独家 非常方便 新人也好上手 查人是一流的,还带循环查询(避免多次查询) 独家2亿车主数据,手机身份证数十亿 新人免费5次.邀请不限制。
+   https://t.me/tianjigeSGK3bot
+
+86. **天机阁社工库之紫薇** <img src="tianjigeSGK2bot.jpg" width="40"> —— @tianjigeSGK2bot
+   页面自述：数据数百亿 独家姓名选人(可手动按选择地区年龄) 全网独家 非常方便 新人也好上手 查人是一流的,还带循环查询(避免多次查询) 独家2亿车主数据,手机身份证数十亿 新人免费5次.邀请不限制。
+   https://t.me/tianjigeSGK2bot
+
+87. **天眼查社工库** <img src="Xcha888bot.jpg" width="40"> —— @Xcha888bot
+   自述可查司法、查档、查冻结、手机定位、男女租房开房记录、找人、快递外卖地址、好友列表，口径铺得很宽。字段越宽越要逐项实测，别一次买大套餐。注意它跟「天眼社工库」不是同一家，名字蹭得像。
+   https://t.me/Xcha888bot
+
+88. **天眼社工库天璇** <img src="tianyanSGK3bot.jpg" width="40"> —— @tianyanSGK3bot
+   页面自述：数据数百亿 独家姓名选人(可手动按选择地区年龄) 全网独家 非常方便 新人也好上手 查人是一流的,还带循环查询(避免多次查询) 独家2亿车主数据,手机身份证数十亿 新人免费5次.邀请不限制。
+   https://t.me/tianyanSGK3bot
+
+89. **鼎盛综合机器人** <img src="DnshZhBOT.jpg" width="40"> —— @DnshZhBOT
+   频道简介原话：二三要素核验，真假地址个户，名下公司、三网名下号，支付宝查全名、电信反查。
+   https://t.me/DnshZhBOT
+
+90. **学姐社工库** <img src="ixj520_bot.jpg" width="40"> —— @ixj520_bot
+   页面自述：机器人数据来自互联网，仅供查询自身隐私信息是否泄露，请勿用于实施违法犯罪活动。 发送内容查询 名字/身份证/手机号/邮箱/信用代码/qq 人工客服 @XJTYX 人工付费查档频道 @XJTYC001 社工库通知频道 @XJSGK001。 入口月活约 12,294。
+   https://t.me/ixj520_bot
+
+91. **鼎盛社工库** <img src="jrjqr_bot.jpg" width="40"> —— @jrjqr_bot
+   频道简介原话：二三要素核验，真假地址个户，名下公司、三网名下号，支付宝查全名、电信反查。
+   https://t.me/jrjqr_bot
+
+92. **一诺社工库-扶光 @YNDB** <img src="xiaohaige_fuguangbot.jpg" width="40"> —— @xiaohaige_fuguangbot
+   频道简介原话：历史地址、酒店记录、地址关联、QQ绑定，机主破解、码反查询、人物画像。有一些独有数据。
+   https://t.me/xiaohaige_fuguangbot
+
+93. **万象社工库** <img src="WanXiangSGK_bot.jpg" width="40"> —— @WanXiangSGK_bot
+   页面自述：数据均取自互联网公开来源，仅限自查本人信息泄露情况，严禁查询他人隐私，使用者自行承担全部法律责任 ✍🏻发送：银行卡｜姓名｜手机号｜邮箱｜身份证 即可发起检索。
+   https://t.me/WanXiangSGK_bot
+
+94. **哈希社工库 2** —— @AnonymousSGKbot
+   频道简介原话：8200万人脸识别，微绑Q绑，手机大关联。
+   https://t.me/AnonymousSGKbot
+
+95. **媛崽の查询机器人** <img src="yuanzaibot.jpg" width="40"> —— @yuanzaibot
+   频道简介原话：全国法人，全国车主，全国猎魔，全户，户籍地址，犯罪记录，工作单位等。
+   https://t.me/yuanzaibot
+
+96. **永旺免费社工库机器人** <img src="AEON_SGKBOT.jpg" width="40"> —— @AEON_SGKBOT
+   频道简介原话：机主、补齐猎魔、核算检测结果、地址反查、车主、法人、概率家庭成员。
+   https://t.me/AEON_SGKBOT
+
+97. **liemo 核验助手** —— @liemo_hy_bot
+   频道简介原话：二三要素核验、人脸对比、法人核验、银行卡四要素、空号检测。支持批量处理。
+   https://t.me/liemo_hy_bot
+
+98. **免费开户机器人（天启-永不落幕）** <img src="aisgk11111bot.jpg" width="40"> —— @aisgk11111bot
+   页面自述：ai社工库通知： ✨双向联系：t.me/Aisgksxbot ✨查档联系唯一客服：t.me/Aisgk888 ✨ 群组：https://t.me/+lW8IyT3-5SY0MGVh ✨任何私聊你的都是骗子。 入口月活约 132,531。
+   https://t.me/aisgk11111bot
+
+99. **幻梦 𝗡𝗲𝘅𝘂𝘀 | 综合机器人** <img src="Kneass_Bot.jpg" width="40"> —— @Kneass_Bot
+   频道简介原话：数据不是很多，主要侧重补齐，机主，核验，营业执照。
+   https://t.me/Kneass_Bot
+
+100. **蜘蛛免费社工库-全能版** <img src="ZZ_SGK_BOT.jpg" width="40"> —— @ZZ_SGK_BOT
+   页面自述：🎁机器人数据来自互联网，仅供查询自身隐私信息是否泄露，请勿用于实施违法犯罪活动。 ✍🏻发送内容查询 &quot;用户名/名字/身份证/手机号/邮箱/信用代码&quot; 🟢官方频道: @ZhizhuSGK_PD 🟢官方客服: @ZhizhuSGK。
+   https://t.me/ZZ_SGK_BOT
+
+101. **见山社工库 （认准我们）** <img src="fuduibot.jpg" width="40"> —— @fuduibot
+   频道简介原话：综合查询、猎魔补齐，二三要素，数据不多重在免费。
+   https://t.me/fuduibot
+
+102. **阿里云隐私信息查询平台** <img src="AliSGK_Bot.jpg" width="40"> —— @AliSGK_Bot
+   频道简介原话：综合机器人、 查快递地址、查车牌、猎魔。
+   https://t.me/AliSGK_Bot
+
+103. **76号档案室** <img src="DT76Hbot.jpg" width="40"> —— @DT76Hbot
+   频道简介原话：多接口综合查询通道，会员解锁深度查询，另有隐藏功能模糊机主、模糊车档、五年医疗、全国猎魔等功能。
+   https://t.me/DT76Hbot
+
+104. **DragonSage** <img src="DragonSage_BOT.jpg" width="40"> —— @DragonSage_BOT
+   频道简介原话：全国法人、名下号、二要素、卡三核验。
+   https://t.me/DragonSage_BOT
+
+105. **免费名下手机号机器人** <img src="tianjicyhbot.jpg" width="40"> —— @tianjicyhbot
+   频道简介原话：好用免费的常用号机器人，每天3次免费查询。
+   https://t.me/tianjicyhbot
+
+106. **免费社工库** —— @lngaob64VIP_bot
+   频道简介原话：酒店记录、车牌轨迹、手机定位。
+   https://t.me/lngaob64VIP_bot
+
+107. **币安万能社工库** <img src="BianSGbot.jpg" width="40"> —— @BianSGbot
+   频道简介原话：综合查询，机主，二三要素。
+   https://t.me/BianSGbot
+
+108. **社工天眼查** <img src="TangRenSGKBOT.jpg" width="40"> —— @TangRenSGKBOT
+   频道简介原话：综合数据、快递、二三要素。
+   https://t.me/TangRenSGKBOT
+
+109. **聚合名下号机器人** <img src="jhmxhBot.jpg" width="40"> —— @jhmxhBot
+   频道简介原话：专查名下手机号。
+   https://t.me/jhmxhBot
+
+110. **黑凤梨-社工机器人** <img src="HFLCD888Bot.jpg" width="40"> —— @HFLCD888Bot
+   频道简介原话：综合数据，全国法人，补齐，名下车，全国车主。
+   https://t.me/HFLCD888Bot
+
+111. **@mijing | 公益机器人** <img src="MiJingHYbot.jpg" width="40"> —— @MiJingHYbot
+   频道简介原话：真假地址个户，户籍地址。
+   https://t.me/MiJingHYbot
+
+112. **九九社工库 【免费机器人】** <img src="jiujiusgkbot.jpg" width="40"> —— @jiujiusgkbot
+   页面自述：社工库满足不了您需求的 可以选择渠道查档 自助报单机器人 @dadadatou8_bot 人工客服： @dadadatou_bot。 入口月活约 12,464。
+   https://t.me/jiujiusgkbot
+
+113. **五月天免费社工库** <img src="sgk250bot.jpg" width="40"> —— @sgk250bot
+   频道简介原话：综合数据查询+多功能全国身份猎魔。
+   https://t.me/sgk250bot
+
+114. **伪豪社工库** <img src="weihaosgk_bot.jpg" width="40"> —— @weihaosgk_bot
+   页面自述：伪豪社工库，帮您开盒全世界嘉豪 免费开大头医疗q反轰炸 只有你想不到，没有我们做不到 官方频道: @weihaosgk 官方客服: @weihaokf_bot。 入口月活约 12,762。
+   https://t.me/weihaosgk_bot
+
+115. **天启社工库** <img src="TianQiSGK_bot.jpg" width="40"> —— @TianQiSGK_bot
+   频道简介原话：全国大头，全国婚姻，车牌号查询，多地法人，社保查询，护照查询。
+   https://t.me/TianQiSGK_bot
+
+116. **天眼社工库天玑** <img src="tysgk03bot.jpg" width="40"> —— @tysgk03bot
+   频道简介原话：猎魔补齐+综合查询，数据还行，需要加入1个频道2个群。
+   https://t.me/tysgk03bot
+
+117. **智网全国户籍机器人 官方认证🌀** <img src="zhiwangBOT.jpg" width="40"> —— @zhiwangBOT
+   频道简介原话：老牌大头个户机器人，被注销后重新上线。
+   https://t.me/zhiwangBOT
+
+118. **柳暗花明法人** <img src="liuanhuaming01_Bot.jpg" width="40"> —— @liuanhuaming01_Bot
+   频道简介原话：28省户籍查询，综合查询。
+   https://t.me/liuanhuaming01_Bot
+
+119. **水滴社工库** <img src="SD_SGK_BOT.jpg" width="40"> —— @SD_SGK_BOT
+   频道简介原话：支持补齐猎魔，综合查询数据也还行，可以靠签到白嫖。
+   https://t.me/SD_SGK_BOT
+
+120. **环球机器人 @kh8888** <img src="huanqiucha_bot.jpg" width="40"> —— @huanqiucha_bot
+   频道简介原话：全国猎魔补齐、车牌查询。
+   https://t.me/huanqiucha_bot
+
+121. **盘古社工库** <img src="pangu7777bot.jpg" width="40"> —— @pangu7777bot
+   频道简介原话：全国猎魔补齐，综合查询数据多，每天签到送一次查询。
+   https://t.me/pangu7777bot
+
+122. **维尔斯-公益社工** <img src="Hugso_bot.jpg" width="40"> —— @Hugso_bot
+   频道简介原话：全国猎魔，补齐，综合查询，签到就能查。
+   https://t.me/Hugso_bot
+
+123. **虎虎社工库机器人** <img src="HuHuAgk_Bot.jpg" width="40"> —— @HuHuAgk_Bot
+   频道简介原话：全国法人、猎魔补齐。
+   https://t.me/HuHuAgk_Bot
+
+124. **蜜雪免费社工库机器人/天眼查** <img src="MXBC_SGKbot.jpg" width="40"> —— @MXBC_SGKbot
+   页面自述：注册即可获取88积分 人工查询认准 蜜雪冰城唯一id： @MXBC_Z 双向私聊客服机器人： @MXBC_KFbot 个人户籍机器人： @MXBC_GHbot 关注频道不迷路：https://t.me/MXBC_CD。 入口月活约 14,731。
+   https://t.me/MXBC_SGKbot
+
+125. **诗人社工库** <img src="D888884_bot.jpg" width="40"> —— @D888884_bot
+   频道简介原话：多地区户籍地、全户、机主等。
+   https://t.me/D888884_bot
+
+126. **阿探信息社工库** <img src="a_tan_bot.jpg" width="40"> —— @a_tan_bot
+   页面自述：24小时秒级响应，稳定保障 证件照片 | 法人信息 | 短信轰炸 人脸识别 | 模糊找人 | 微信反查 👑只服务高端客户 10年品牌。
+   https://t.me/a_tan_bot
+
+127. **🅥社工库源头查档机器人** <img src="shegongkuSGK129_bot.jpg" width="40"> —— @shegongkuSGK129_bot
+   页面自述：全网唯一社工库（源头直出） 社工库源头频道：https://t.me/shegongkuyuantou 社工库客服专员：https://t.me/gfsgk。 入口月活约 85,208。
+   https://t.me/shegongkuSGK129_bot
+
+128. **xiaou综合机器人** <img src="clzhbot.jpg" width="40"> —— @clzhbot
+   页面自述：专业对接律所量大给优势价格实惠联系 @xiaoutianyancha。 入口月活约 15,409。
+   https://t.me/clzhbot
+
+129. **一诺社工库 @YNDB** <img src="xhgsgk_bot.jpg" width="40"> —— @xhgsgk_bot
+   页面自述：@XiaoHaiGe_SGK 一诺担保 @xiaohaigeSGK 一诺通知 @xiaohaigechadang 一诺供需 @YNDB_GQDH 公群导航。 入口月活约 34,704。
+   https://t.me/xhgsgk_bot
+
+130. **免费社工库 拼多多** <img src="pinduoduoshegongkubot.jpg" width="40"> —— @pinduoduoshegongkubot
+   频道收录，暂无一句话说明，能力以实测为准。 入口月活约 24,513。
+   https://t.me/pinduoduoshegongkubot
+
+131. **喜力-免费业务机器人** <img src="xilimfbot.jpg" width="40"> —— @xilimfbot
+   频道收录，暂无一句话说明，能力以实测为准。 入口月活约 20,964。
+   https://t.me/xilimfbot
+
+132. **奉先 - 抖反全系列自助机器人** <img src="douyinyewubot.jpg" width="40"> —— @douyinyewubot
+   页面自述：全网唯一24小时抖音全系列自助机器人，打造安全低价平台！报单信息绝对隐私，回单即删，不会保留任何用户报单数据，源头收单出单，更效率，更优价！。 入口月活约 51,430。
+   https://t.me/douyinyewubot
+
+133. **情报局社工库之白虎** <img src="QingBaoJuBWbot.jpg" width="40"> —— @QingBaoJuBWbot
+   频道收录，暂无一句话说明，能力以实测为准。 入口月活约 33,532。
+   https://t.me/QingBaoJuBWbot
+
+134. **情报局社工库之青龙** <img src="QingBaoJuXWsgkbot.jpg" width="40"> —— @QingBaoJuXWsgkbot
+   频道收录，暂无一句话说明，能力以实测为准。 入口月活约 29,253。
+   https://t.me/QingBaoJuXWsgkbot
+
+135. **新之助社工库** <img src="xzzsgkbot.jpg" width="40"> —— @xzzsgkbot
+   入口在线、标题挂了品牌名，但页面自述是 Telegram 默认的联系提示，没公开字段清单、没写免费额度。建议先私聊看菜单，小额实测出不出结果再谈付费。月活 1.5 万说明有人在用。
+   https://t.me/xzzsgkbot
+
+136. **智库隐私查询机器人** <img src="zksgkbot.jpg" width="40"> —— @zksgkbot
+   页面自述：所有数据来自互联网，禁止用于违fa犯zui，数据仅供参考 官方频道：@ZKGFTZ 客服：@zkrgkf。 入口月活约 25,571。
+   https://t.me/zksgkbot
+
+137. **暗影社工库👾** <img src="AnYingSGKbot.jpg" width="40"> —— @AnYingSGKbot
+   页面自述：紧急复通 频道 @anyingsgk 客服💁‍♀️ @anyinbot。 入口月活约 11,527。
+   https://t.me/AnYingSGKbot
+
+138. **档案室免费社工库** <img src="dasskgbot.jpg" width="40"> —— @dasskgbot
+   频道收录，暂无一句话说明，能力以实测为准。 入口月活约 11,456。
+   https://t.me/dasskgbot
+
+139. **🏴‍☠️ 海盗社工库【永久免费】** <img src="HaiDaoSgkBot.jpg" width="40"> —— @HaiDaoSgkBot
+   页面自述：🏴‍☠️ 全网最全社工库&amp;永久免费 🎁 机器人数据来自互联网，仅供查询自身隐私信息是否泄露，请勿用于实施违法犯罪活动。 📜 查看帮助请发送:/help 📣 官方频道:https://t.me/haidaosgk。 入口月活约 10,228。
+   https://t.me/HaiDaoSgkBot
+
+140. **Hive社工库机器人** <img src="HiveSGK1_BOT.jpg" width="40"> —— @HiveSGK1_BOT
+   频道简介原话：猎魔补齐，每天签到领积分。
+   https://t.me/HiveSGK1_BOT
+
+141. **Kali免費社エ庫机器人** <img src="Kali_SGK_Bot.jpg" width="40"> —— @Kali_SGK_Bot
+   频道简介原话：综合常规查询，全国猎魔。
+   https://t.me/Kali_SGK_Bot
+
+142. **Master** <img src="BaKaMasterBot.jpg" width="40"> —— @BaKaMasterBot
+   频道简介原话：二三要素校验。
+   https://t.me/BaKaMasterBot
+
+143. **NCBOT** <img src="WS_NCBOT.jpg" width="40"> —— @WS_NCBOT
+   频道简介原话：补齐，综合查询。
+   https://t.me/WS_NCBOT
+
+144. **RainbowSGK** <img src="RainbowSGK_Bot.jpg" width="40"> —— @RainbowSGK_Bot
+   频道简介原话：补齐，查法人，查学历。
+   https://t.me/RainbowSGK_Bot
+
+145. **X - Master 查询维护** <img src="DataFox_BOT.jpg" width="40"> —— @DataFox_BOT
+   频道简介原话：查机主、户口地址。
+   https://t.me/DataFox_BOT
+
+146. **Zone全国个户新一代** <img src="zonegh1_bot.jpg" width="40"> —— @zonegh1_bot
+   频道简介原话：公网真地址个户。
+   https://t.me/zonegh1_bot
+
+147. **万事通免费社工库** <img src="WST_SGK_Bot.jpg" width="40"> —— @WST_SGK_Bot
+   页面自述：通知频道: @WSTSGKPD 供需频道：@WSTSGKPDGX 交流群组：@WSTSGKQZ 万事通付费查档员: @Wanshitong_kefu。
+   https://t.me/WST_SGK_Bot
+
+148. **全国法人股东财务机器人** <img src="farengudong_bot.jpg" width="40"> —— @farengudong_bot
+   频道简介原话：新出的法人查询机器人，每天可以签到白嫖，需要关注1个频道。
+   https://t.me/farengudong_bot
+
+149. **天机阁社工库之乾坤** <img src="tianjigebot.jpg" width="40"> —— @tianjigebot
+   频道简介原话：全国猎魔补齐，数据量不是很多。
+   https://t.me/tianjigebot
+
+150. **天网社工机器人** <img src="TWshegong_bot.jpg" width="40"> —— @TWshegong_bot
+   页面自述：天网查档，一手渠道，频道：https://t.me/TWMB_1 免费查询群组：https://t.me/TWsgk_2 社工机器人：@TWshegong_bot 双向私聊：@TWshegongkubot。
+   https://t.me/TWshegong_bot
+
+151. **太极-核验兼查询机器人【神威】** <img src="mfsgktjbot.jpg" width="40"> —— @mfsgktjbot
+   频道简介原话：新出的法人查询机器人，每天可以签到白嫖，需要关注1个频道。
+   https://t.me/mfsgktjbot
+
+152. **小红书机器人 ️️** <img src="xhssgkBOT.jpg" width="40"> —— @xhssgkBOT
+   页面自述：🔰RefugeTechCommunity 避难所社区 @RefugeTech 🟢万事商城论坛 (闲鱼暗网商场) @OnceMall 🔴小红书社工库 @xhsSGK 使用小红书社工库，开盒始终快人一步！。
+   https://t.me/xhssgkBOT
+
+153. **无罪社工库** <img src="wzsgkBot.jpg" width="40"> —— @wzsgkBot
+   频道简介原话：数据不错，可以猎魔补齐，有的数据别的机器人没有但这个能查到。
+   https://t.me/wzsgkBot
+
+154. **星恋-政务机器人** <img src="xinglianvip_bot.jpg" width="40"> —— @xinglianvip_bot
+   频道简介原话：多功能，全国法人手机，绘制功能。
+   https://t.me/xinglianvip_bot
+
+155. **杰拉德社工库** <img src="JieladeSGKBOT.jpg" width="40"> —— @JieladeSGKBOT
+   频道简介原话：说是红鼻子团队的机器人，综合机器人，人口猎魔。
+   https://t.me/JieladeSGKBOT
+
+156. **社工库机器人** <img src="bsgkbot.jpg" width="40"> —— @bsgkbot
+   自述用于查询个人隐私泄漏，自称拥有市面上最全的库、傻瓜搜索式查询，并强调认准官方频道 @bsgkgfpd 和客服 @bsgkgfkf 防骗。这类自称最全的看实测，不看口号。
+   https://t.me/bsgkbot
+
+157. **社工库机器人 查档机器人 免费社工库** <img src="d69Bot.jpg" width="40"> —— @d69Bot
+   页面自述：源头查档欢迎咨询 🔥案例频道 @hahaxiao 哈哈笑 🔥人工客服 @w3777。
+   https://t.me/d69Bot
+
+158. **群组探测器 · TG群关系扫描机器人** <img src="GroupTanCebot.jpg" width="40"> —— @GroupTanCebot
+   频道简介原话：查电报群关系、历史用户名、历史发言记录等。
+   https://t.me/GroupTanCebot
+
+159. **阿拉丁神灯机器人** <img src="ALDshendeng_bot.jpg" width="40"> —— @ALDshendeng_bot
+   频道简介原话：免费社工库，可以猎魔补齐。
+   https://t.me/ALDshendeng_bot
+
+160. **鸭子免费社工** <img src="free_mf_SGK_BOT.jpg" width="40"> —— @free_mf_SGK_BOT
+   频道简介原话：补齐，综合查询。
+   https://t.me/free_mf_SGK_BOT
+
+161. **8P社工库【免费机器人-无影】** <img src="SGK8Pbot.jpg" width="40"> —— @SGK8Pbot
+   页面自述：📁机器人数据覆盖全国13.8亿人口，仅供查询自身隐私信息是否泄露，请勿用于实施违法犯罪活动！ ✍️ 官方频道 @SGK8P 💁 官方客服 @sgk8pkefu。
+   https://t.me/SGK8Pbot
+
+162. **AISGK** <img src="aishegongkubot.jpg" width="40"> —— @aishegongkubot
+   频道简介原话：可以签到白嫖，好用。
+   https://t.me/aishegongkubot
+
+163. **BUG社工库机器人** <img src="BUGSGK_BOT.jpg" width="40"> —— @BUGSGK_BOT
+   频道简介原话：可以签到白嫖，好用。
+   https://t.me/BUGSGK_BOT
+
+164. **C罗全国医疗机器人** —— @panguylgh_bot
+   频道收录，暂无一句话说明。
+   https://t.me/panguylgh_bot
+
+165. **DATA007-泄露数据查询🤖** <img src="DATA_007bot.jpg" width="40"> —— @DATA_007bot
+   频道简介原话：可以签到白嫖，好用。
+   https://t.me/DATA_007bot
+
+166. **Datainit** —— @Datainit_bot
+   频道收录，暂无一句话说明。
+   https://t.me/Datainit_bot
+
+167. **Death！** <img src="muyin_Death_bot.jpg" width="40"> —— @muyin_Death_bot
+   页面自述：史上最牛逼检验机器人！ 内附超多政务功能 ！ （PS：还有很多批量检验的功能哦） 频道 @morisummer888 客服 @nlqun。
+   https://t.me/muyin_Death_bot
+
+168. **Hand政务机器人** —— @HandSGK_BOT
+   频道简介原话：可以签到白嫖，好用。
+   https://t.me/HandSGK_BOT
+
+169. **Hope机器人** <img src="HereisHopeBot.jpg" width="40"> —— @HereisHopeBot
+   频道收录，暂无一句话说明。
+   https://t.me/HereisHopeBot
+
+170. **Space X 隐私信息查询平台** <img src="SpaceSGK_bot.jpg" width="40"> —— @SpaceSGK_bot
+   频道简介原话：可以签到白嫖，好用。
+   https://t.me/SpaceSGK_bot
+
+171. **Toronto社工库** <img src="TorontoSGKbot.jpg" width="40"> —— @TorontoSGKbot
+   频道简介原话：可以签到白嫖，好用。
+   https://t.me/TorontoSGKbot
+
+172. **XE社工库** <img src="XeptsgkBot.jpg" width="40"> —— @XeptsgkBot
+   频道简介原话：可以签到白嫖，好用。
+   https://t.me/XeptsgkBot
+
+173. **hope社工机器人** <img src="shegongkuhope_bot.jpg" width="40"> —— @shegongkuhope_bot
+   频道简介原话：淘宝18E、顺丰贴吧数据，智能检索，深度挖掘。
+   https://t.me/shegongkuhope_bot
+
+174. **pwnedData** <img src="pwnedloginfo_bot.jpg" width="40"> —— @pwnedloginfo_bot
+   频道简介原话：国外社工库机器人，查海外账户。
+   https://t.me/pwnedloginfo_bot
+
+175. **万维社工库** <img src="WANWEISGKBOT.jpg" width="40"> —— @WANWEISGKBOT
+   页面自述：【万维社工库】 【官方】唯一人工客服： @WanWeikf 其它均为假冒‼️。
+   https://t.me/WANWEISGKBOT
+
+176. **乐子人社工库** <img src="lezirensgk_bot.jpg" width="40"> —— @lezirensgk_bot
+   频道收录，暂无一句话说明，能力以实测为准。
+   https://t.me/lezirensgk_bot
+
+177. **传奇社工库** <img src="chuan_qi_sgkbot.jpg" width="40"> —— @chuan_qi_sgkbot
+   频道简介原话：7e机主。
+   https://t.me/chuan_qi_sgkbot
+
+178. **佐罗🐋全能Bot** <img src="zuoluosgk_bot.jpg" width="40"> —— @zuoluosgk_bot
+   页面自述：一个专门为你服务的bot 官方客服 @huigui68。
+   https://t.me/zuoluosgk_bot
+
+179. **你的小助手✨** <img src="youxs520_bot.jpg" width="40"> —— @youxs520_bot
+   页面自述：公益核验机器人0v0 是永久公益哦～ 轻云薄雾～总是少年行乐处。
+   https://t.me/youxs520_bot
+
+180. **侦探社智能机器人** <img src="sztsgkbot.jpg" width="40"> —— @sztsgkbot
+   频道收录，暂无一句话说明，能力以实测为准。
+   https://t.me/sztsgkbot
+
+181. **免费社工库机器人** <img src="sgkinfo_bot.jpg" width="40"> —— @sgkinfo_bot
+   名字直接标「免费社工库机器人」，但页面自述是默认联系提示，没写免费额度和字段覆盖。先私聊问额度，能出结果再考虑要不要加钱。
+   https://t.me/sgkinfo_bot
+
+182. **免费话费余额查询助手** <img src="huafei_helper_bot.jpg" width="40"> —— @huafei_helper_bot
+   频道简介原话：查话费余额、联通移动话费充值缴费记录、电费查询。
+   https://t.me/huafei_helper_bot
+
+183. **全国法人 @beihaiapi** <img src="QuanGuoFr_BOT.jpg" width="40"> —— @QuanGuoFr_BOT
+   频道简介原话：可以签到白嫖，好用。
+   https://t.me/QuanGuoFr_BOT
+
+184. **刺头政务** <img src="xiaomingcitou_bot.jpg" width="40"> —— @xiaomingcitou_bot
+   频道收录，暂无一句话说明。
+   https://t.me/xiaomingcitou_bot
+
+185. **包子店** <img src="baozidbot.jpg" width="40"> —— @baozidbot
+   自述综合机器人，挂了两个家：@baozisgk、@baozidiansgk。综合类的字段清单没写，先小额试出结果再谈量。
+   https://t.me/baozidbot
+
+186. **医疗记录发票bot-免费查档开户** —— @yiliaopjbot
+   频道简介原话：签到两天可以查询一次。
+   https://t.me/yiliaopjbot
+
+187. **叮当猫机器人** <img src="DingDangCats_Bot.jpg" width="40"> —— @DingDangCats_Bot
+   频道简介原话：可以签到白嫖，好用。
+   https://t.me/DingDangCats_Bot
+
+188. **小u免费大头** —— @xiaoumianfeidatoubot
+   频道简介原话：免费查大头，邀请签到都可以获得积分，邀请到79人可以获得大量积分。
+   https://t.me/xiaoumianfeidatoubot
+
+189. **小u社工库** <img src="xiaousgkbot.jpg" width="40"> —— @xiaousgkbot
+   频道简介原话：免费查大头，邀请签到都可以获得积分，邀请到79人可以获得大量积分。
+   https://t.me/xiaousgkbot
+
+190. **小丑社工库 - 动态频道** <img src="CLAYSSGKbot.jpg" width="40"> —— @CLAYSSGKbot
+   标题写的是「小丑社工库 - 动态频道」，页面自述为空。这类名字带「频道」的一般把公告、换域名、维护通知放在频道里，机器人只做查询，用之前先翻频道最新消息。
+   https://t.me/CLAYSSGKbot
+
+191. **平安社工库** <img src="pasgkbot.jpg" width="40"> —— @pasgkbot
+   频道收录，暂无一句话说明。
+   https://t.me/pasgkbot
+
+192. **影查档 Robot_Pro** <img src="Ro_Probot.jpg" width="40"> —— @Ro_Probot
+   频道收录，暂无一句话说明，能力以实测为准。
+   https://t.me/Ro_Probot
+
+193. **搜狗社工库** <img src="SOUGOUSGK_BOT.jpg" width="40"> —— @SOUGOUSGK_BOT
+   频道简介原话：老牌机器人重新上线。
+   https://t.me/SOUGOUSGK_BOT
+
+194. **新世界** <img src="Data888_bot.jpg" width="40"> —— @Data888_bot
+   频道收录，暂无一句话说明。
+   https://t.me/Data888_bot
+
+195. **无名社工机器人** <img src="wmsgk_bot.jpg" width="40"> —— @wmsgk_bot
+   频道简介原话：可以签到白嫖，好用。
+   https://t.me/wmsgk_bot
+
+196. **星源 SGK** <img src="XinYzx_BOT.jpg" width="40"> —— @XinYzx_BOT
+   频道简介原话：数据多。
+   https://t.me/XinYzx_BOT
+
+197. **星盾社工库** <img src="XD_SGK_bot.jpg" width="40"> —— @XD_SGK_bot
+   频道收录，暂无一句话说明。
+   https://t.me/XD_SGK_bot
+
+198. **梁朝伟-社工机器人** <img src="liangchaoweiSGbot.jpg" width="40"> —— @liangchaoweiSGbot
+   频道收录，暂无一句话说明。
+   https://t.me/liangchaoweiSGbot
+
+199. **派蒙多功能机器人** <img src="PaimengSGK0bot.jpg" width="40"> —— @PaimengSGK0bot
+   频道收录，暂无一句话说明，能力以实测为准。
+   https://t.me/PaimengSGK0bot
+
+200. **淘宝社工库** <img src="TBSGKBot.jpg" width="40"> —— @TBSGKBot
+   频道收录，暂无一句话说明，能力以实测为准。
+   https://t.me/TBSGKBot
+
+201. **淡泊社工庫** <img src="i321Bot.jpg" width="40"> —— @i321Bot
+   自述数据来自互联网、只建议查自身信息是否泄漏，没写字段清单和额度。老派写法，能力以私聊实测为准。
+   https://t.me/i321Bot
+
+202. **王大拿社工库** <img src="WDNSGK888bot.jpg" width="40"> —— @WDNSGK888bot
+   频道收录，暂无一句话说明，能力以实测为准。
+   https://t.me/WDNSGK888bot
+
+203. **玖盛 - 查询机器人** <img src="jscx_888_bot.jpg" width="40"> —— @jscx_888_bot
+   页面自述：玖盛团队倾力支持，适用于综合信息查询 官方频道: @jsdb_888 玖盛供需: @jsgx_888。
+   https://t.me/jscx_888_bot
+
+204. **社工库机器人推荐** —— @HMBBSGKBOT
+   频道简介原话：免费综合数据机器人，数据量180e-230e，。
+   https://t.me/HMBBSGKBOT
+
+205. **社工库查档** <img src="ATMCDBOT.jpg" width="40"> —— @ATMCDBOT
+   自述「奥特漫天眼查档」，主推人工对接（客服 @ATMYYDS、双向联系 @ATMCDBOT），页面没列可查字段。这类入口自助程度有限，先问清楚能出什么、多少钱，别先付。
+   https://t.me/ATMCDBOT
+
+206. **社工庫机器人 – 永久免費** <img src="SGK_2024_BOT.jpg" width="40"> —— @SGK_2024_BOT
+   频道简介原话：可以签到白嫖，好用。
+   https://t.me/SGK_2024_BOT
+
+207. **社工庫機器人** <img src="DuteSGKBot.jpg" width="40"> —— @DuteSGKBot
+   繁体入口，页面自述只有「About」一项，字段清单、免费额度都没公开。这种只能私聊点菜单看它给什么选项，别指望简介里能看出覆盖范围。
+   https://t.me/DuteSGKBot
+
+208. **福尔摩斯** <img src="fuemosibot.jpg" width="40"> —— @fuemosibot
+   频道简介原话：查tg群关系。
+   https://t.me/fuemosibot
+
+209. **空壳bot🤖** <img src="Freeshegongku_bot.jpg" width="40"> —— @Freeshegongku_bot
+   页面自述：机器人已更新，请移步至新机器人 @kongke2bot。
+   https://t.me/Freeshegongku_bot
+
+210. **米奇社工库** <img src="mqsgK_bot.jpg" width="40"> —— @mqsgK_bot
+   频道简介原话：可以签到白嫖，好用。
+   https://t.me/mqsgK_bot
+
+211. **红帽社工库** <img src="Redhatsgk_bot.jpg" width="40"> —— @Redhatsgk_bot
+   频道简介原话：免费猎魔。
+   https://t.me/Redhatsgk_bot
+
+212. **综合机器人🤖** <img src="ysh123456bot.jpg" width="40"> —— @ysh123456bot
+   频道收录，暂无一句话说明，能力以实测为准。
+   https://t.me/ysh123456bot
+
+213. **酷T社工库机器人** <img src="coolsgk_bot.jpg" width="40"> —— @coolsgk_bot
+   页面只给了官方群 @KuTsgk，能查什么、免费多少都没公开。群里通常有公告和别人的使用反馈，进群看一眼再决定试不试。
+   https://t.me/coolsgk_bot
+
+214. **🌈高歌大数据-全行资源** <img src="GPoc_GEbot.jpg" width="40"> —— @GPoc_GEbot
+   自述数据持续供应、有问题直接说；挂了官方客服 @GPoc_GE 和 24 小时客服。是人工对接型入口，不是纯自助查询，下单前把字段、价格、出结果时间都问明白。
+   https://t.me/GPoc_GEbot
+
+215. **🔍和平社工库查询bot** <img src="HePingSGKbot.jpg" width="40"> —— @HePingSGKbot
+   频道简介原话：可以签到白嫖，好用。
+   https://t.me/HePingSGKbot
+
+216. **🔍（新）阿虎社工库查询机器人** <img src="AhucxBot.jpg" width="40"> —— @AhucxBot
+   频道简介原话：可以签到白嫖，好用。
+   https://t.me/AhucxBot
+
+217. **🔰黑盒-𝑩𝒍𝒂𝒄𝒌 𝑩𝑶𝑿-社工库** <img src="sgkboxbot.jpg" width="40"> —— @sgkboxbot
+   频道简介原话：被注销了，重新上线，31e地址，免费查历史地址必备。
+   https://t.me/sgkboxbot
+
+218. **🕵️ Seed侦探机器人-塔赞科技** <img src="seedsgk2_bot.jpg" width="40"> —— @seedsgk2_bot
+   页面自述：🕵️ Seed · 你的智能侦探助手 📢 官方频道 @SGK_Seed 🏢 塔赞科技 @tazan。
+   https://t.me/seedsgk2_bot
+
+219. **小熊个户机器人** <img src="xiaoxionggehubot.jpg" width="40"> —— @xiaoxionggehubot
+   频道简介原话：个户真假地址大头，非免费。入口本身没写公开的查询范围说明，字段按频道这一句里点到的方向计，没写到的部分不替它补。
+   https://t.me/xiaoxionggehubot
+
+
 ## 网站入口（本站资源）
 
 1. **个人信息查询社工库** —— 主流社工库查询入口汇总，支持多库数据比对
